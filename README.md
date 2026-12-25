@@ -25,11 +25,11 @@ I work on **retrieval-augmented generation (RAG), AI agents, and applied ML** �
 | Project | What it does | Stack |
 |---|---|---|
 | [**Groundline**](https://github.com/Yogesh07050/groundline) | AI customer support that only says what your business actually knows — grounded answers, honest handoffs, and a log of every knowledge gap. [▶ Watch the demo](https://github.com/Yogesh07050/groundline/releases/download/v1.0/Groundline-Demo.mp4) | TypeScript · Node.js · SQLite |
-| [**Document Q&A Chatbot**](https://github.com/Yogesh07050/DOCUMENT-Q-A-CHATBOT) | Production-ready RAG for document Q&A with scored, traceable context for every answer | FastAPI · FAISS · sentence-transformers · Streamlit |
-| [**MCP-RAG**](https://github.com/Yogesh07050/MCP-RAG) | Multi-domain RAG that routes questions to specialised MCP tool servers (maths, physics, social) when documents aren't enough | LangChain · FAISS · MCP · Langfuse |
+| [**Document Q&A Chatbot**](https://github.com/Yogesh07050/document-qa-chatbot) | Production-ready RAG for document Q&A with scored, traceable context for every answer | FastAPI · FAISS · sentence-transformers · Streamlit |
+| [**mcp-rag**](https://github.com/Yogesh07050/mcp-rag) | Multi-domain RAG that routes questions to specialised MCP tool servers (maths, physics, social) when documents aren't enough | LangChain · FAISS · MCP · Langfuse |
 | [**UNSEEN**](https://github.com/Yogesh07050/unseen) | Voice-first Scripture companion built for the Gloo AI Hackathon 2026 — verified Scripture, safety-first design, PWA + Android | TypeScript · Whisper · Gloo AI |
-| [**Flourishing AI Scorer**](https://github.com/Yogesh07050/streamlit-FAI) | Scores and regenerates text across the seven Flourishing AI dimensions, following the FAI paper's rubric | Python · Streamlit · Gloo AI |
-| [**AI Portfolio Chatbot**](https://github.com/Yogesh07050/my-ai-chatbot) | A chatbot that speaks for me — trained on my portfolio, streaming responses, Tamil + English aware | Next.js · Tailwind · Framer Motion |
+| [**Flourishing AI Scorer**](https://github.com/Yogesh07050/flourishing-ai-scorer) | Scores and regenerates text across the seven Flourishing AI dimensions, following the FAI paper's rubric | Python · Streamlit · Gloo AI |
+| [**AI Portfolio Chatbot**](https://github.com/Yogesh07050/ai-portfolio-chatbot) | A chatbot that speaks for me — trained on my portfolio, streaming responses, Tamil + English aware | Next.js · Tailwind · Framer Motion |
 
 ## Toolbox
 
@@ -39,7 +39,7 @@ I work on **retrieval-augmented generation (RAG), AI agents, and applied ML** �
 
 ## Earlier experiments
 
-Where I started: [traffic sign detection with CNNs](https://github.com/Yogesh07050/Traffic-sign-detection) · [movie recommendation with KNN](https://github.com/Yogesh07050/recommendationsystem) · [CLIP multi-modal classification](https://github.com/Yogesh07050/Clip-POC) · [natural-language-to-SQL chatbot](https://github.com/Yogesh07050/cost-analysis-Chatbot) · [embedded Superset dashboards](https://github.com/Yogesh07050/Apache-Superset-Dashboard-Embedding)
+Where I started: [traffic sign detection with CNNs](https://github.com/Yogesh07050/traffic-sign-detection) · [movie recommendation with KNN](https://github.com/Yogesh07050/movie-recommendation-system) · [CLIP multi-modal classification](https://github.com/Yogesh07050/clip-classification) · [natural-language-to-SQL chatbot](https://github.com/Yogesh07050/sql-agent-chatbot) · [embedded Superset dashboards](https://github.com/Yogesh07050/superset-dashboard-embedding)
 
 ---
 
