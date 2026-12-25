@@ -25,6 +25,8 @@ I work on **retrieval-augmented generation (RAG), AI agents, and applied ML** �
 | Project | What it does | Stack |
 |---|---|---|
 | [**Groundline**](https://github.com/Yogesh07050/groundline) | AI customer support that only says what your business actually knows — grounded answers, honest handoffs, and a log of every knowledge gap. [▶ Watch the demo](https://github.com/Yogesh07050/groundline/releases/download/v1.0/Groundline-Demo.mp4) | TypeScript · Node.js · SQLite |
+| [**OpsFlow AI**](https://github.com/Yogesh07050/opsflow-ai) | AI-assisted business operations automation — purchase requests, expenses, vendor onboarding. AI reads, deterministic rules validate, humans approve. [▶ Live](https://opsflow-web-gku9.onrender.com/login) | TypeScript · Workflow engine · OCR |
+| [**AI Budget**](https://github.com/Yogesh07050/ai-budget) | Plan the cost of your AI application before you build it — LLM/RAG/infra cost planner + free calculators, no signup. [▶ Live at aibudget.in](https://www.aibudget.in) | TypeScript · Next.js |
 | [**Document Q&A Chatbot**](https://github.com/Yogesh07050/document-qa-chatbot) | Production-ready RAG for document Q&A with scored, traceable context for every answer | FastAPI · FAISS · sentence-transformers · Streamlit |
 | [**mcp-rag**](https://github.com/Yogesh07050/mcp-rag) | Multi-domain RAG that routes questions to specialised MCP tool servers (maths, physics, social) when documents aren't enough | LangChain · FAISS · MCP · Langfuse |
 | [**UNSEEN**](https://github.com/Yogesh07050/unseen) | Voice-first Scripture companion built for the Gloo AI Hackathon 2026 — verified Scripture, safety-first design, PWA + Android | TypeScript · Whisper · Gloo AI |
