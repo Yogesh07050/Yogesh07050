@@ -7,8 +7,8 @@
 ![Python](https://img.shields.io/badge/Python-0f5c4a?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0f5c4a?style=flat-square&logo=fastapi&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-0f5c4a?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-0f5c4a?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-0f5c4a?style=flat-square&logo=nextdotjs&logoColor=white)
+![Langgrap](https://img.shields.io/badge/TypeScript-0f5c4a?style=flat-square&logo=typescript&logoColor=white)
+![crewai](https://img.shields.io/badge/Next.js-0f5c4a?style=flat-square&logo=nextdotjs&logoColor=white)
 
 📍 Tamil Nadu, India · 💼 Junior ML Developer at Justo
 
