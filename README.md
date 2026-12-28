@@ -2,7 +2,7 @@
 
 # Hi, I'm Yogesh 👋
 
-### Junior ML Developer building grounded AI — systems that answer from evidence, not imagination.
+### AI/ML Engineer building grounded AI — systems that answer from evidence, not imagination.
 
 ![Python](https://img.shields.io/badge/Python-0f5c4a?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0f5c4a?style=flat-square&logo=fastapi&logoColor=white)
@@ -10,7 +10,7 @@
 ![Langgrap](https://img.shields.io/badge/Langgraph-0f5c4a?style=flat-square&logo=typescript&logoColor=white)
 ![crewai](https://img.shields.io/badge/Crewai-0f5c4a?style=flat-square&logo=nextdotjs&logoColor=white)
 
-📍 Tamil Nadu, India · 💼 Junior ML Developer at Justo
+📍 Tamil Nadu, India · 💼 AI/ML Engineer at Justo
 
 </div>
 
